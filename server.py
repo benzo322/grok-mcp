@@ -24,7 +24,7 @@ PROTOCOL_VERSION = "2024-11-05"
 SERVER_INFO = {"name": "grok-mcp", "version": "0.1.0"}
 
 DEFAULT_TIMEOUT = int(os.environ.get("GROK_MCP_TIMEOUT", "600"))
-GROK_BIN = os.environ.get("GROK_BIN") or shutil.which("grok") or os.path.expanduser("~/apps/grok/grok")
+GROK_BIN = os.environ.get("GROK_BIN") or shutil.which("grok") or os.path.expanduser("~/.grok/bin/grok")
 
 TOOLS: list[dict[str, Any]] = [
     {
